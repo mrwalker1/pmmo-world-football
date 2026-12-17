@@ -1,42 +1,49 @@
--- Test harness only. Excluded from the engine manifest.
-local world = {}
-local function player(id,team)
-    return {id=id,team=team,in_match=true,state={},seconds=0,x=0,z=0}
+local function player(id,x,z)
+    return {id=id,x=x,z=z,hp=100,seated=false,zones={pitch=true}}
 end
-local blue,orange,mate = player(0,0),player(1,1),player(2,0)
-local function run(p,event)
-    local a = handle(event or "timer",p,"play",world) or {}
-    if a.key then world[a.key]=a.value end
-    if a.player_key then p.state[a.player_key]=a.player_value end
-    return a
+local b,o,m = player(0,0,-5),player(1,0,5),player(2,-3,-4)
+local all={b}
+step(0,all)
+assert(b.hud=="Waiting for another player")
+all={b,o,m}
+step(1,all)
+-- Discover team assignment from the named reset, independent of iteration order.
+step(601,all)
+for _,p in pairs(all) do
+    if p.reset=="start1" then b=p elseif p.reset=="start2" then o=p else m=p end
 end
-assert(run(blue,"match_start").value == 0)
-assert(run(blue).mob_order == "follow")
-run(blue)
-assert(run(orange).mob_order == nil)
-blue.seconds=2
-run(blue)
-mate.x=2
-assert(run(mate).mob_order == "follow")
-run(mate)
-mate.seconds=2
-run(mate)
-orange.x=1
-assert(run(orange).mob_order == "follow")
-orange.z=-17.1
-assert(run(orange,"zone_enter").points == 1)
-assert(run(orange).points == nil)
-run(blue)
-blue.z=17
-assert(run(blue).points == 1)
-blue.z=0
-run(blue)
-blue.z=-17
-assert(run(blue).points == nil and world.owner==0)
-blue.z=0
-run(blue)
-blue.x=11.2
-assert(run(blue).mob_order=="reset" and world.owner==0)
-blue.in_match=false
-assert(run(blue).timer==nil)
-return "Match checks passed"
+assert(b.color==m.color and b.color~=o.color)
+b.x,b.z,o.x,o.z,m.x,m.z=0,0,0,5,-3,-4
+step(661,all)
+assert(handle("tick",b,"").mob_order=="follow")
+o.z=1
+step(662,all)
+assert(b.suffix==" [BALL]")
+step(751,all)
+assert(handle("timer",o,"ball").mob_order=="follow")
+o.z,o.zones.blue=-17,true
+step(752,all)
+assert(o.banner[1][3].text=="1 Orange")
+assert(handle("tick",b,"").mob_order=="reset")
+o.z,o.zones.blue=5,nil
+step(812,all)
+m.x,m.z=2,0
+step(902,all)
+assert(m.suffix==" [BALL]")
+m.x=11.2
+step(903,all)
+assert(m.notice=="Out of play")
+m.x,m.z=-3,-4
+for i=1,3 do
+    b.z,b.zones.orange=0,nil
+    step(903+61*i-1,all)
+    b.z,b.zones.orange=17,true
+    step(903+61*i,all)
+    assert(b.banner[1][1].text=="Blue "..i)
+end
+assert(b.hud=="Blue win! Rematch in 5")
+step(1386,all)
+assert(b.banner[1][1].text=="Blue 0")
+step(1387,{o})
+assert(o.hud=="Waiting for another player")
+return "Kickoff, protection, tackle, pass, goals, out, win, rematch and departure passed"

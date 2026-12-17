@@ -26,9 +26,14 @@ const map=require('./'+mapPath)
 for(const d of map.decorations)assert(paths.has('models/'+d.visual+'.json'))
 for(const o of map.objects)assert(paths.has('prefabs/'+o.prefab+'.json'))
 assert(!w.files.some(f=>f.startsWith('game_modes/')))
-assert(!('mode' in map.arena))
-assert.equal(map.arena.spawns.length,4)
-assert.equal(map.arena.goal,3)
+assert(!('arena' in map))
+assert.equal(Object.keys(map.locations).length,4)
+for(const [x,z] of Object.values(map.locations)){
+  const [a,b,c,d]=map.zones.pitch
+  assert(x>a && x<c && z>b && z<d)
+}
+const src=fs.readFileSync('scripts/server.luau','utf8')
+assert(!/match_join|match_start|match_end|in_match|start_match|\.team\b|\.points\b/.test(src))
 assert.equal(require('./mobs/ball.json').temperament,'passive')
 assert.deepEqual(require('./inventory.json').starter,[])
 assert(!w.files.some(f=>f.startsWith('items/')))
