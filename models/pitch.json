@@ -1174,12 +1174,27 @@
     "position": [
       -11,
       0.022,
-      0
+      -8.5
     ],
     "size": [
       0.12,
       0.012,
-      34
+      17
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -11,
+      0.022,
+      8.5
+    ],
+    "size": [
+      0.12,
+      0.012,
+      17
     ],
     "color": "fffdf0",
     "ink": false
@@ -1324,12 +1339,27 @@
     "position": [
       -14,
       0.25,
-      0
+      -7.5
     ],
     "size": [
       1,
       0.5,
-      30
+      15
+    ],
+    "color": "11243c",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -14,
+      0.25,
+      7.5
+    ],
+    "size": [
+      1,
+      0.5,
+      15
     ],
     "color": "11243c",
     "ink": false
@@ -1699,12 +1729,27 @@
     "position": [
       -15,
       0.5,
-      0
+      -7.5
     ],
     "size": [
       1,
       1,
-      30
+      15
+    ],
+    "color": "11243c",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -15,
+      0.5,
+      7.5
+    ],
+    "size": [
+      1,
+      1,
+      15
     ],
     "color": "11243c",
     "ink": false
@@ -2074,12 +2119,27 @@
     "position": [
       -16,
       0.75,
-      0
+      -7.5
     ],
     "size": [
       1,
       1.5,
-      30
+      15
+    ],
+    "color": "11243c",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -16,
+      0.75,
+      7.5
+    ],
+    "size": [
+      1,
+      1.5,
+      15
     ],
     "color": "11243c",
     "ink": false
@@ -2090,66 +2150,6 @@
       -16,
       1.66,
       -14
-    ],
-    "size": [
-      0.74,
-      0.32,
-      0.82
-    ],
-    "color": "00c6ff",
-    "ink": false
-  },
-  {
-    "shape": "cube",
-    "position": [
-      -16,
-      1.66,
-      -13
-    ],
-    "size": [
-      0.74,
-      0.32,
-      0.82
-    ],
-    "color": "00c6ff",
-    "ink": false
-  },
-  {
-    "shape": "cube",
-    "position": [
-      -16,
-      1.66,
-      -12
-    ],
-    "size": [
-      0.74,
-      0.32,
-      0.82
-    ],
-    "color": "fffdf0",
-    "ink": false
-  },
-  {
-    "shape": "cube",
-    "position": [
-      -16,
-      1.66,
-      -11
-    ],
-    "size": [
-      0.74,
-      0.32,
-      0.82
-    ],
-    "color": "00c6ff",
-    "ink": false
-  },
-  {
-    "shape": "cube",
-    "position": [
-      -16,
-      1.66,
-      -9
     ],
     "size": [
       0.74,

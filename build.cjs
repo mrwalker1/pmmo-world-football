@@ -8,7 +8,13 @@ function save(path,data) {
 const white='fffdf0', navy='11243c', gold='ffbd21'
 const pitch=[], net=[]
 function box(parts,x,y,z,w,h,d,color) {
-  parts.push({shape:'cube',position:[x,y,z],size:[w,h,d],color,ink:false})
+  // Keep long pitch elements within the 24-unit span used by the turf.
+  const count = Math.ceil(d / 24)
+  const depth = d / count
+  for (let i = 0; i < count; i++) {
+    const center = z + (i - (count - 1) / 2) * depth
+    parts.push({shape:'cube',position:[x,y,center],size:[w,h,depth],color,ink:false})
+  }
 }
 function line(x,z,w,d) {box(pitch,x,.022,z,w,.012,d,white)}
 for(let i=0;i<12;i++) box(pitch,0,0,i*3-16.5,24,.024,3,i%2?'228457':'299463')

@@ -11,6 +11,11 @@ for (const path of world.files) {
   if (path.endsWith('.json')) asset(path)
   if (path.startsWith('models/')) {
     const parts = asset(path)
+    // Conservative package budget, not a documented engine maximum.
+    for (const [index, part] of parts.entries()) {
+      assert(part.size.length === 3 && part.size.every(n => Number.isFinite(n) && n > 0 && n <= 24),
+        path + ' part ' + index + ': invalid size ' + part.size)
+    }
     assert(Array.isArray(parts) && parts.length >= 1 && parts.length <= 128,
       path + ': expected 1-128 parts')
   }
