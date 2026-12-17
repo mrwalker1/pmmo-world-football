@@ -6,7 +6,6 @@
   "files": [
     "hud.json",
     "inventory.json",
-    "game_modes/football.json",
     "scripts/server.luau",
     "mobs/ball.json",
     "models/ball.json",
