@@ -81,14 +81,14 @@ save('items/football.json',{name:'Penalty kick',size:[1,1],slot:'main',model:'fo
 save('inventory.json',{starter:[{kind:'football',slot:'main'}]})
 save('models/target.json',[sphere('body',navy,1.28),sphere('body',gold,1.22),...[-1,1].flatMap(s=>[sphere('body',gold,1.08,0,0,s*.15),sphere('body',white,.78,0,0,s*.33),sphere('body','ff5043',.46,0,0,s*.51)])])
 save('mobs/target.json',{name:'Goal target',model:'target',xp:0,respawn_seconds:3,leash:2,
-  behavior:{type:'quadruped',max_hp:1,chase_speed:0,turn_rate:12,speed_per_missing_leg:0,
+  behavior:{type:'quadruped',max_hp:1,chase_speed:1.5,turn_rate:15,speed_per_missing_leg:.2,
     patrol_speed:1.1,patrol_path:[[-.75,0],[.75,0]],patrol_pause_seconds:.35,patrol_stagger_ticks:29,
     return_pause_seconds:1,ranged_heal_delay_seconds:4,reaction_seconds:1,
-    attack:{reach:.01,damage:0,height:1,height_loss_per_leg:0,low_height:1,low_damage:0,cooldown_seconds:2,strike_ticks:20},
+    attack:{reach:.5,damage:1,height:1,height_loss_per_leg:.05,low_height:.44,low_damage:1,cooldown_seconds:2,strike_ticks:20},
     body:{standing_height:1.15,fallen_height:.65,head_offset_y:0,head_offset_z:0,head_melee_multiplier:1,head_projectile_multiplier:1,
       sections:[{part:'body',z:0,y:1.15,radius:.65}],legs:[[-.1,-.1],[-.1,.1],[.1,-.1],[.1,.1]],
       leg_heights:[1,1.1,1.2],leg_radius:.01,low_sweep_height:.01,leg_sweep_radius:.01,fallen_leg_radius:.01,fallen_leg_span:[.1,.2]},
-    corpse_seconds:.1,loot:[]}})
+    corpse_seconds:1,loot:[]}})
 save('maps/pitch.json',{field_limit:45,sky_color:'509dda',horizon_color:'ffdec2',meadow_seed:28942,
   landscape:require('./maps/airfield.json').landscape,sound_sets:{rifle:['kick'],football:['kick']},
   player_spawns:[[0,-6],[0,6],[-2,-6],[2,6]],objects,decorations,mobs:{target:targets}})

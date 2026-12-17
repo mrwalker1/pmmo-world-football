@@ -31,6 +31,10 @@ const item = asset('items/'+asset('inventory.json').starter[0].kind+'.json')
 asset('models/'+item.model+'.json')
 const target = asset('mobs/target.json')
 asset('models/'+target.model+'.json')
+const {attack, ...movement} = target.behavior
+for (const [key, value] of Object.entries({...movement, ...attack})) {
+  if (typeof value === 'number') assert(value > 0, 'Expected positive target stat: ' + key)
+}
 assert(item.firearm.damage >= target.behavior.max_hp)
 assert.equal(map.player_spawns.length,world.max_players)
 assert.equal(map.mobs.target.length,4)
