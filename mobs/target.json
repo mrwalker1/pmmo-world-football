@@ -1,0 +1,89 @@
+{
+  "name": "Goal target",
+  "model": "target",
+  "xp": 0,
+  "respawn_seconds": 3,
+  "leash": 2,
+  "behavior": {
+    "type": "quadruped",
+    "max_hp": 1,
+    "chase_speed": 0,
+    "turn_rate": 12,
+    "speed_per_missing_leg": 0,
+    "patrol_speed": 1.1,
+    "patrol_path": [
+      [
+        -0.75,
+        0
+      ],
+      [
+        0.75,
+        0
+      ]
+    ],
+    "patrol_pause_seconds": 0.35,
+    "patrol_stagger_ticks": 29,
+    "return_pause_seconds": 1,
+    "ranged_heal_delay_seconds": 4,
+    "reaction_seconds": 1,
+    "attack": {
+      "reach": 0.01,
+      "damage": 0,
+      "height": 1,
+      "height_loss_per_leg": 0,
+      "low_height": 1,
+      "low_damage": 0,
+      "cooldown_seconds": 2,
+      "strike_ticks": 20
+    },
+    "body": {
+      "standing_height": 1.15,
+      "fallen_height": 0.65,
+      "head_offset_y": 0,
+      "head_offset_z": 0,
+      "head_melee_multiplier": 1,
+      "head_projectile_multiplier": 1,
+      "sections": [
+        {
+          "part": "body",
+          "z": 0,
+          "y": 1.15,
+          "radius": 0.65
+        }
+      ],
+      "legs": [
+        [
+          -0.1,
+          -0.1
+        ],
+        [
+          -0.1,
+          0.1
+        ],
+        [
+          0.1,
+          -0.1
+        ],
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      "leg_heights": [
+        1,
+        1.1,
+        1.2
+      ],
+      "leg_radius": 0.01,
+      "low_sweep_height": 0.01,
+      "leg_sweep_radius": 0.01,
+      "fallen_leg_radius": 0.01,
+      "fallen_leg_span": [
+        0.1,
+        0.2
+      ]
+    },
+    "corpse_seconds": 0.1,
+    "loot": []
+  }
+}

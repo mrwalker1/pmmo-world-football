@@ -1,0 +1,108 @@
+{
+  "field_limit": 45,
+  "sky_color": "509dda",
+  "horizon_color": "ffdec2",
+  "meadow_seed": 28942,
+  "landscape": {
+    "grass": [
+      "496752",
+      "aeb477"
+    ],
+    "trees": [
+      "29473d",
+      "557659"
+    ],
+    "hills": [
+      "4b606b",
+      "878681"
+    ]
+  },
+  "sound_sets": {
+    "rifle": [
+      "kick"
+    ],
+    "football": [
+      "kick"
+    ]
+  },
+  "player_spawns": [
+    [
+      0,
+      -6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      -2,
+      -6
+    ],
+    [
+      2,
+      6
+    ]
+  ],
+  "objects": [
+    {
+      "prefab": "post",
+      "x": -4.1,
+      "z": -17
+    },
+    {
+      "prefab": "post",
+      "x": 4.1,
+      "z": -17
+    },
+    {
+      "prefab": "post",
+      "x": -4.1,
+      "z": 17
+    },
+    {
+      "prefab": "post",
+      "x": 4.1,
+      "z": 17
+    }
+  ],
+  "decorations": [
+    {
+      "visual": "pitch",
+      "x": 0,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "net",
+      "x": 0,
+      "z": -17,
+      "yaw": 3.1416
+    },
+    {
+      "visual": "net",
+      "x": 0,
+      "z": 17,
+      "yaw": 0
+    }
+  ],
+  "mobs": {
+    "target": [
+      [
+        -2.5,
+        -16.85
+      ],
+      [
+        2.5,
+        -16.85
+      ],
+      [
+        -2.5,
+        16.85
+      ],
+      [
+        2.5,
+        16.85
+      ]
+    ]
+  }
+}

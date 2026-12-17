@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "size": [
+    0.2,
+    3,
+    0.2
+  ],
+  "visual": "post",
+  "player_radius": 0.36
+}

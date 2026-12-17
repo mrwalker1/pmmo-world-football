@@ -1,0 +1,15 @@
+{
+  "name": "Penalty kick",
+  "size": [
+    1,
+    1
+  ],
+  "slot": "main",
+  "model": "football",
+  "tint": "ffbd21",
+  "firearm": {
+    "damage": 1,
+    "speed": 28,
+    "interval_ticks": 75
+  }
+}

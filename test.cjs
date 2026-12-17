@@ -1,0 +1,32 @@
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const world = require('./world.json')
+const map = require('./maps/' + world.entry_map + '.json')
+function asset(path) {
+  assert(world.files.includes(path), path)
+  return require('./' + path)
+}
+for (const path of world.files) {
+  assert(fs.existsSync(path), path)
+  if (path.endsWith('.json')) asset(path)
+}
+for (const {visual} of map.decorations) asset('models/'+visual+'.json')
+for (const {prefab} of map.objects) {
+  const post = asset('prefabs/'+prefab+'.json')
+  asset('models/'+post.visual+'.json')
+}
+for (const sounds of Object.values(map.sound_sets))
+  for (const sound of sounds) assert(world.files.includes('audio/'+sound+'.wav'))
+const item = asset('items/'+asset('inventory.json').starter[0].kind+'.json')
+asset('models/'+item.model+'.json')
+const target = asset('mobs/target.json')
+asset('models/'+target.model+'.json')
+assert(item.firearm.damage >= target.behavior.max_hp)
+assert.equal(map.player_spawns.length,world.max_players)
+assert.equal(map.mobs.target.length,4)
+for (const [x,z] of map.mobs.target) {
+  assert(Math.abs(z) < 17 && Math.abs(z) > 16)
+  for (const [dx] of target.behavior.patrol_path)
+    assert(Math.abs(x+dx)+target.behavior.body.sections[0].radius < 4)
+}
+console.log('Manifest, spawns, one-hit scoring setup and goal clearance passed.')

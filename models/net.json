@@ -1,0 +1,992 @@
+[
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      2.9,
+      0
+    ],
+    "size": [
+      8.4,
+      0.2,
+      0.2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4.1,
+      1.4,
+      2
+    ],
+    "size": [
+      0.12,
+      2.8,
+      0.12
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4.1,
+      1.4,
+      2
+    ],
+    "size": [
+      0.12,
+      2.8,
+      0.12
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -3.6,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -3.6,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -3.2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -3.2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2.8,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2.8,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2.4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2.4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -1.6,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -1.6,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -1.2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -1.2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -0.8,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -0.8,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -0.4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -0.4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0.4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0.4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0.8,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0.8,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      1.2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      1.2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      1.6,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      1.6,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2.4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2.4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2.8,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      2.8,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      3.2,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      3.2,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      3.6,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      3.6,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      1.4,
+      2
+    ],
+    "size": [
+      0.022,
+      2.8,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      0.4,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      0.4,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      0.4,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      0.8,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      0.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      0.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      1.2,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      1.2,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      1.2,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      1.6,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      1.6,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      1.6,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      2,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      2,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      2,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      2.4,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      2.4,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      2.4,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      0,
+      2.8,
+      2
+    ],
+    "size": [
+      8,
+      0.022,
+      0.022
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      -4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  },
+  {
+    "shape": "cube",
+    "position": [
+      4,
+      2.8,
+      1
+    ],
+    "size": [
+      0.022,
+      0.022,
+      2
+    ],
+    "color": "fffdf0",
+    "ink": false
+  }
+]

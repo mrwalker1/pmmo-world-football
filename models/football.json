@@ -1,0 +1,114 @@
+[
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "fffdf0",
+    "position": [
+      0,
+      0.1,
+      -0.22
+    ],
+    "size": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      -0.14,
+      0.1,
+      -0.22
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      0,
+      -0.04,
+      -0.22
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      0,
+      0.1,
+      -0.36
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      0.14,
+      0.1,
+      -0.22
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      0,
+      0.24,
+      -0.22
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  },
+  {
+    "anchor": "weapon",
+    "shape": "round",
+    "color": "11243c",
+    "position": [
+      0,
+      0.1,
+      -0.08
+    ],
+    "size": [
+      0.16,
+      0.16,
+      0.16
+    ],
+    "ink": false
+  }
+]
