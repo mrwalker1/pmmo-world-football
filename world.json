@@ -1,21 +1,21 @@
 {
-  "name": "Penalty Club",
+  "name": "Five Yard Football",
   "engine_version": 1,
   "entry_map": "pitch",
   "max_players": 4,
   "files": [
-    "audio/kick.wav",
+    "hud.json",
     "inventory.json",
-    "items/football.json",
-    "mobs/target.json",
-    "models/football.json",
-    "models/net.json",
+    "game_modes/football.json",
+    "scripts/server.luau",
+    "mobs/ball.json",
+    "models/ball.json",
+    "models/blue.json",
+    "models/orange.json",
+    "models/post.json",
+    "prefabs/post.json",
     "models/pitch.json",
     "models/pitch_2.json",
-    "models/pitch_3.json",
-    "models/post.json",
-    "models/target.json",
-    "prefabs/post.json",
-    "scripts/server.luau"
+    "models/pitch_3.json"
   ]
 }

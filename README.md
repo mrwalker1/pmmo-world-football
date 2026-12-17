@@ -1,9 +1,23 @@
-﻿# Penalty Club
+# Five Yard Football
 
-A cooperative PMMO shooting drill for 1–4 players. Stand on a white penalty spot, face the nearer goal, aim at a moving gold target and use the normal fire control. Five hits complete a round. Targets return after three seconds.
+A weapon-free Project MMO engine 1 possession game for two to four players. Blue attacks the orange crossbar. Orange attacks blue. The first team to three wins.
 
-The host handles shots as projectiles and targets as mobs. The spot is an honour rule. There is no dribbling or simulated rolling ball.
+## Enter
 
-Run node build.cjs to regenerate the assets, then node test.cjs to check the package. The original shooter files are retained for reference and excluded from the football manifest.
+Once the owner publishes this root directory on a public GitHub default branch, open https://brickwall.dev/mmo/ and stand on the ground facing at least 2.5 clear units. Open Game menu, paste the bare repository URL, choose Create portal and walk through. Reuse an existing portal for that destination.
 
-For a host smoke test, join with two players, alternate hits, check the fifth resets the counter, and verify a miss leaves the counter unchanged.
+Walk onto the pitch with a friend. The ten-second countdown starts with two players. Join before kickoff for doubles. A departure resets play.
+
+## Play
+
+Run within 1.2 units of centre to claim possession. Follow the HUD. First touch protects you for roughly one to two seconds. After that a teammate within 2.4 units automatically receives possession and an opponent within 1.55 can steal it. Spread out to avoid unwanted transfers.
+
+Run across the opposing goal line between the posts with possession. Going wide or crossing your own line returns play to centre. After each goal return to the centre spot for the next possession.
+
+Engine 1 has no documented rigid-body ball, direct kick input, aim vector or ball collision events. A passive follower represents the ball. The HUD and carrier position determine play even if the follower lags or stays away from centre after reset. Transfers are automatic. No free shots, independent rolling or airborne passes.
+
+## Checks
+
+Run node test.cjs for static checks. For a Luau simulation, wrap scripts/server.luau inside a function, assign its returned handler to local handle and append match-test.luau. Neither test is in the world manifest. In the host, check follower handoffs, goal resets and match completion with two players.
+
+Reference https://brickwall.dev/mmo/docs/llms-full.txt

@@ -1,8 +1,7 @@
 {
-  "starter": [
-    {
-      "kind": "football",
-      "slot": "main"
-    }
+  "starter": [],
+  "retired": [
+    "football",
+    "m4"
   ]
 }

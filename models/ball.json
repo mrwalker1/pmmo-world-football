@@ -1,0 +1,113 @@
+[
+  {
+    "shape": "round",
+    "anchor": "body",
+    "size": [
+      0.72,
+      0.72,
+      0.72
+    ],
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "color": "fffdf0"
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      -0.263,
+      0,
+      0
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      0.263,
+      0,
+      0
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      0,
+      -0.263,
+      0
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      0,
+      0.263,
+      0
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      0,
+      0,
+      -0.263
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  },
+  {
+    "shape": "round",
+    "anchor": "body",
+    "position": [
+      0,
+      0,
+      0.263
+    ],
+    "size": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color": "102442",
+    "ink": false
+  }
+]

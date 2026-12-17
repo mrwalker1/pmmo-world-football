@@ -1,46 +1,34 @@
-const assert = require('node:assert/strict')
-const fs = require('node:fs')
-const world = require('./world.json')
-const map = require('./maps/' + world.entry_map + '.json')
-function asset(path) {
-  assert(world.files.includes(path), path)
-  return require('./' + path)
-}
-for (const path of world.files) {
-  assert(fs.existsSync(path), path)
-  if (path.endsWith('.json')) asset(path)
-  if (path.startsWith('models/')) {
-    const parts = asset(path)
-    // Conservative package budget, not a documented engine maximum.
-    for (const [index, part] of parts.entries()) {
-      assert(part.size.length === 3 && part.size.every(n => Number.isFinite(n) && n > 0 && n <= 24),
-        path + ' part ' + index + ': invalid size ' + part.size)
+const fs=require('node:fs')
+const assert=require('node:assert/strict')
+const w=require('./world.json')
+const paths=new Set(w.files)
+assert(paths.size===w.files.length && paths.size<=96 && w.engine_version===1)
+const mapPath='maps/'+w.entry_map+'.json'
+assert(!paths.has(mapPath) && !paths.has('world.json'))
+let total=0
+for (const file of [mapPath,...paths]){
+  const size=fs.statSync(file).size
+  total+=size
+  assert(size<=(file.startsWith('models/')?131072:65536))
+  if (!file.endsWith('.json')) continue
+  const data=require('./'+file)
+  if(file.startsWith('models/')){
+    assert(data.length>=1 && data.length<=128)
+    for(const part of data){
+      assert(part.size.every(v=>v>=.0001 && v<=30))
+      assert(part.position.every(v=>Math.abs(v)<=30))
+      assert(/^[a-f0-9]{6}$/i.test(part.color))
     }
-    assert(Array.isArray(parts) && parts.length >= 1 && parts.length <= 128,
-      path + ': expected 1-128 parts')
   }
 }
-for (const {visual} of map.decorations) asset('models/'+visual+'.json')
-for (const {prefab} of map.objects) {
-  const post = asset('prefabs/'+prefab+'.json')
-  asset('models/'+post.visual+'.json')
-}
-for (const sounds of Object.values(map.sound_sets))
-  for (const sound of sounds) assert(world.files.includes('audio/'+sound+'.wav'))
-const item = asset('items/'+asset('inventory.json').starter[0].kind+'.json')
-asset('models/'+item.model+'.json')
-const target = asset('mobs/target.json')
-asset('models/'+target.model+'.json')
-const {attack, ...movement} = target.behavior
-for (const [key, value] of Object.entries({...movement, ...attack})) {
-  if (typeof value === 'number') assert(value > 0, 'Expected positive target stat: ' + key)
-}
-assert(item.firearm.damage >= target.behavior.max_hp)
-assert.equal(map.player_spawns.length,world.max_players)
-assert.equal(map.mobs.target.length,4)
-for (const [x,z] of map.mobs.target) {
-  assert(Math.abs(z) < 17 && Math.abs(z) > 16)
-  for (const [dx] of target.behavior.patrol_path)
-    assert(Math.abs(x+dx)+target.behavior.body.sections[0].radius < 4)
-}
-console.log('Manifest, spawns, one-hit scoring setup and goal clearance passed.')
+assert(total<=524288 && fs.statSync('world.json').size<=8192)
+const map=require('./'+mapPath)
+for(const d of map.decorations)assert(paths.has('models/'+d.visual+'.json'))
+for(const o of map.objects)assert(paths.has('prefabs/'+o.prefab+'.json'))
+const mode=require('./game_modes/'+map.arena.mode+'.json')
+assert.equal(mode.assignment.length,map.arena.spawns.length)
+assert.equal(mode.kill_points,0)
+assert.equal(require('./mobs/ball.json').temperament,'passive')
+assert.deepEqual(require('./inventory.json').starter,[])
+assert(!w.files.some(f=>f.startsWith('items/')))
+console.log('Package checks passed',total,'bytes')
