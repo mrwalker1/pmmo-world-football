@@ -19,7 +19,7 @@ for(let i=0;i<48;i++){
   pitch.at(-1).rotation=[0,a,0]
 }
 line(0,0,.36,.36)
-const decorations=[{visual:'pitch',x:0,z:0,yaw:0}], objects=[], targets=[]
+const decorations=[], objects=[], targets=[]
 for(const s of [-1,1]){
   const color=s<0?'00c6ff':'ff5846'
   line(s*11,0,.12,34)
@@ -54,7 +54,13 @@ for(let i=1;i<=7;i++){
   box(net,0,i*.4,2,8,.022,.022,white)
   for(const s of [-1,1]) box(net,s*4,i*.4,1,.022,.022,2,white)
 }
-save('models/pitch.json',pitch)
+// Engine 1 allows at most 128 parts per model. Keep the same map origin.
+const partLimit = 128
+for (let start = 0; start < pitch.length; start += partLimit) {
+  const visual = start === 0 ? 'pitch' : 'pitch_' + (start / partLimit + 1)
+  save('models/' + visual + '.json', pitch.slice(start, start + partLimit))
+  decorations.push({visual, x:0, z:0, yaw:0})
+}
 save('models/net.json',net)
 save('models/post.json',[{shape:'cube',size:[.2,3,.2],position:[0,1.5,0],color:white}])
 save('prefabs/post.json',{model:'wall',size:[.2,3,.2],visual:'post',player_radius:.36})

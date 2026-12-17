@@ -9,6 +9,11 @@ function asset(path) {
 for (const path of world.files) {
   assert(fs.existsSync(path), path)
   if (path.endsWith('.json')) asset(path)
+  if (path.startsWith('models/')) {
+    const parts = asset(path)
+    assert(Array.isArray(parts) && parts.length >= 1 && parts.length <= 128,
+      path + ': expected 1-128 parts')
+  }
 }
 for (const {visual} of map.decorations) asset('models/'+visual+'.json')
 for (const {prefab} of map.objects) {

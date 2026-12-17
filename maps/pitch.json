@@ -67,12 +67,6 @@
   ],
   "decorations": [
     {
-      "visual": "pitch",
-      "x": 0,
-      "z": 0,
-      "yaw": 0
-    },
-    {
       "visual": "net",
       "x": 0,
       "z": -17,
@@ -82,6 +76,24 @@
       "visual": "net",
       "x": 0,
       "z": 17,
+      "yaw": 0
+    },
+    {
+      "visual": "pitch",
+      "x": 0,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "pitch_2",
+      "x": 0,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "pitch_3",
+      "x": 0,
+      "z": 0,
       "yaw": 0
     }
   ],

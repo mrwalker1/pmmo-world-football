@@ -11,6 +11,8 @@
     "models/football.json",
     "models/net.json",
     "models/pitch.json",
+    "models/pitch_2.json",
+    "models/pitch_3.json",
     "models/post.json",
     "models/target.json",
     "prefabs/post.json",
